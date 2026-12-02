@@ -3,9 +3,9 @@ import FinalCta from './FinalCta';
 import { CASE_PATH, CASE_SLUGS, KB_PATH, OWN_SOFTWARE_PATH, SITE_URL, kbArticlePath, type CaseSlug, type Locale } from '../../../content/locale';
 import { caseName } from '../../../content/cases';
 import { KB_UI } from '../../../content/kb';
-import { organization } from '../../../content/meta';
 import type { Dict } from '../../../content/dict';
 import type { Article, ArticleMeta } from '../../utils/bilgi';
+import { breadcrumb, orgRef, personRef } from '../../utils/jsonld';
 
 /**
  * PAKET-P8 G5. Bilgi Bankası list (/bilgi-bankasi/, /en/knowledge-base/) and article pages. V2 nav + footer via
@@ -38,7 +38,7 @@ function MetaLine({ locale, article }: { locale: Locale; article: ArticleMeta })
 export function KbListPage({ locale, dict, articles }: { locale: Locale; dict: Dict; articles: ArticleMeta[] }) {
     const ui = KB_UI[locale];
     return (
-        <SubPage locale={locale} dict={dict} paths={KB_PATH} meta={ui.meta}>
+        <SubPage locale={locale} dict={dict} paths={KB_PATH} meta={ui.meta} jsonLd={[breadcrumb(locale, [{ name: ui.titleShort, path: KB_PATH[locale] }])]}>
             <section className="mx-auto max-w-7xl px-6 pb-24 pt-10 lg:pb-32 lg:pt-16">
                 <p className="text-[12px] font-medium uppercase tracking-[0.12em] text-v2-blue">{ui.eyebrow}</p>
                 <h1 className="mt-4 max-w-[820px] text-[36px] font-light leading-[1.1] text-white lg:text-[56px]">{ui.title}</h1>
@@ -78,13 +78,13 @@ export function KbArticlePage({ locale, dict, article, hasOther }: { locale: Loc
         inLanguage: locale,
         mainEntityOfPage: SITE_URL + path,
         image: SITE_URL + article.ogImage,
-        author: { '@type': 'Organization', name: organization.name, url: SITE_URL + '/' },
-        publisher: { '@type': 'Organization', name: organization.legalName, logo: { '@type': 'ImageObject', url: SITE_URL + organization.logo } }
+        author: personRef, // SEO-1 (visible byline: Faz 2)
+        publisher: orgRef
     };
     const others = [system, ...(system.href === own.href ? [] : [own])];
 
     return (
-        <SubPage locale={locale} dict={dict} paths={paths} meta={{ title: article.metaTitle, description: article.description, ogImage: article.ogImage }} jsonLd={[jsonLd]}>
+        <SubPage locale={locale} dict={dict} paths={paths} meta={{ title: article.metaTitle, description: article.description, ogImage: article.ogImage }} jsonLd={[jsonLd, breadcrumb(locale, [{ name: ui.titleShort, path: KB_PATH[locale] }, { name: article.title, path }])]}>
             <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-6 pb-16 pt-10 lg:grid-cols-12 lg:gap-8 lg:pb-24 lg:pt-16">
                 <article lang={locale} className="v2-legal min-w-0 lg:col-span-8">
                     <a href={KB_PATH[locale]} className="inline-flex min-h-11 items-center text-[12px] font-medium uppercase tracking-[0.12em] text-v2-blue transition-colors hover:text-white">

@@ -14,8 +14,8 @@ export const turkisgAi: CaseContent = {
     extraLink: { label: 'TRY IT FREE →', href: 'https://app.turkisgai.doveify.io' },
     image: sysImg('turkisg-ai', 'hero.webp', 843, 562, 'TurkİSG AI — hazard analysis from a photo'),
     meta: {
-        title: 'TurkİSG AI — OHS AI Assistant | Doveify',
-        description: 'OHS AI assistant: regulation Q&A, hazard analysis and corrective action reports from photos, practice exams. Trained on Turkish OHS regulations.',
+        title: 'TurkİSG AI — Occupational Safety AI Assistant | Doveify', // SEO-1
+        description: 'Occupational safety AI assistant: regulation Q&A, hazard analysis and corrective action reports from photos, practice exams, checklists.', // SEO-1 (≤140)
         ogImage: '/og/turkisg-ai-en.png'
     },
     forWhom: {

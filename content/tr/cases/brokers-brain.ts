@@ -13,7 +13,7 @@ export const brokersBrain: CaseContent = {
     image: { ...sysImg('brokers-brain', 'hero.webp', 1600, 1067, "Broker's Brain — talep paneli"), srcSet: '/products/brokers-brain.webp 1200w, /systems/brokers-brain/hero.webp 1600w' }, // PAKET-P8 G7
     meta: {
         title: 'Broker\'s Brain — Emlak CRM ve WhatsApp Otomasyonu | Doveify', // PAKET-P8 G2
-        description: 'Emlak CRM: WhatsApp\'tan gelen talepleri toplar, yapay zekâyla nitelendirir, doğru danışmana yönlendirir. Gayrimenkul ofisleri için WhatsApp otomasyonu.',
+        description: 'Emlak CRM: WhatsApp\'tan gelen talepleri toplar, yapay zekâyla nitelendirir, doğru danışmana yönlendirir.', // SEO-1 (≤140)
         ogImage: '/og/brokers-brain.png'
     },
     forWhom: {

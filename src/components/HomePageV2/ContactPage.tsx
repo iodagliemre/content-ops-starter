@@ -6,6 +6,7 @@ import Instagram from '../svgs/instagram';
 import { CONTACT_PATH, type Locale } from '../../../content/locale';
 import type { Dict } from '../../../content/dict';
 import type { ContactChannel, ContactContent } from '../../../content/contact';
+import { breadcrumb } from '../../utils/jsonld';
 
 /**
  * PAKET-P7 G1 (Emre #1, #7). /iletisim/ and /en/contact/. Desktop: left column H1 (300 48px) + subline +
@@ -18,7 +19,7 @@ const ICONS = { whatsapp: WhatsApp, email: Mail, instagram: Instagram } as const
 
 export default function ContactPage({ locale, dict, content }: { locale: Locale; dict: Dict; content: ContactContent }) {
     return (
-        <SubPage locale={locale} dict={dict} paths={CONTACT_PATH} meta={content.meta}>
+        <SubPage locale={locale} dict={dict} paths={CONTACT_PATH} meta={content.meta} jsonLd={[breadcrumb(locale, [{ name: dict.nav.contact, path: CONTACT_PATH[locale] }])]}>
             <section className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-6 pb-20 pt-10 lg:grid-cols-12 lg:grid-rows-[auto_1fr] lg:gap-x-8 lg:gap-y-10 lg:pb-32 lg:pt-16">
                 <div className="lg:col-span-5 lg:col-start-1 lg:row-start-1">
                     <h1 className="text-[32px] font-light leading-[1.15] text-white lg:text-[48px]">{content.heading}</h1>

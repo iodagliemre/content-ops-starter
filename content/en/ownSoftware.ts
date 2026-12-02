@@ -6,7 +6,7 @@ import { STATEMENT } from '../ownership';
 
 export const ownSoftware: OwnSoftwareContent = {
     meta: {
-        title: 'Get Your Own Software Built — Custom Software | Doveify',
+        title: 'Custom Software Development — Systems You Own | Doveify', // SEO-1
         description: 'Custom software development: a system your business owns instead of rented tools. The code, the data and the infrastructure are yours.',
         ogImage: '/og/kendi-yaziliminiz-en.png'
     },

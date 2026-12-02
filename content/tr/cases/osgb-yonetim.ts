@@ -13,8 +13,8 @@ export const osgbYonetim: CaseContent = {
     liveUrl: 'https://osgb.doveify.io',
     image: sysImg('osgb-yonetim', 'hero.webp', 1494, 996, 'OSGB Yönetim — Dashboard'),
     meta: {
-        title: 'OSGB Yönetim — OSGB Yazılımı | Doveify',
-        description: "OSGB yazılımı: firma, doküman, İSG Katip atama planlama, performans, anket ve finans tek panelde. Excel'lerin yerine OSGB yönetim programı.",
+        title: 'OSGB Yazılımı — OSGB Yönetim Programı | Doveify', // SEO-1
+        description: 'OSGB\'ler için kaynak kodu size ait yönetim yazılımı. 2015\'ten beri OSGB\'de çalışan bir İSG uzmanı tasarladı.', // SEO-1 (≤140)
         ogImage: '/og/osgb-yonetim.png'
     },
     forWhom: {

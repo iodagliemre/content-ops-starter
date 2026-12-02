@@ -7,6 +7,8 @@ import { caseName } from '../../../content/cases';
 import type { Dict } from '../../../content/dict';
 import type { OwnSoftwareContent } from '../../../content/ownSoftware';
 import type { RelatedLink } from '../../utils/case-props';
+import { breadcrumb } from '../../utils/jsonld';
+import { KB_UI } from '../../../content/kb';
 
 /**
  * PAKET-P8 G4. /kendi-yaziliminiz/ and /en/your-own-software/. Same building blocks as the homepage and the system
@@ -35,7 +37,7 @@ export default function OwnSoftwarePage({ locale, dict, content, related }: { lo
     const [saas, doveify] = content.comparison.columns;
 
     return (
-        <SubPage locale={locale} dict={dict} paths={OWN_SOFTWARE_PATH} meta={content.meta} jsonLd={[service, faqPage]}>
+        <SubPage locale={locale} dict={dict} paths={OWN_SOFTWARE_PATH} meta={content.meta} jsonLd={[service, faqPage, breadcrumb(locale, [{ name: KB_UI[locale].ownSoftware.title, path: OWN_SOFTWARE_PATH[locale] }])]}>
             <section className="v2-fade-up mx-auto max-w-7xl px-6 pb-16 pt-10 lg:pb-24 lg:pt-16">
                 <p className="text-[12px] font-medium uppercase tracking-[0.12em] text-v2-blue">{content.eyebrow}</p>
                 <h1 className="mt-4 max-w-[900px] text-[40px] font-light leading-[1.05] text-white lg:text-[64px]">{content.title}</h1>

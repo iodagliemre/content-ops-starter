@@ -12,8 +12,8 @@ export const clinicOs: CaseContent = {
     liveUrl: 'https://clinic.doveify.io', // PAKET-P8 G1
     image: sysImg('clinic-os', 'hero.webp', 1596, 1064, 'Clinic OS management panel on a laptop screen'), // PAKET-P8 G7
     meta: {
-        title: 'Clinic OS — Clinic Management Software | Doveify', // PAKET-P8 G2
-        description: 'Clinic management software: appointments, patient records, billing and WhatsApp in one place. A clinic booking system on the clinic\'s own infrastructure.',
+        title: 'Clinic Management Software and Booking System | Clinic OS', // SEO-1
+        description: 'Appointments, patient records, payments and WhatsApp on one screen. No monthly subscription; the system belongs to your clinic.', // SEO-1 (≤140)
         ogImage: '/og/clinic-os-en.png'
     },
     forWhom: {

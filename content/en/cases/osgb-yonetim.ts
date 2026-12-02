@@ -14,8 +14,8 @@ export const osgbYonetim: CaseContent = {
     liveUrl: 'https://osgb.doveify.io',
     image: sysImg('osgb-yonetim', 'hero.webp', 1494, 996, 'OSGB Management — dashboard'),
     meta: {
-        title: 'OSGB Management — OHS Service Provider Software | Doveify',
-        description: 'OSGB software: companies, documents, İSG Katip assignment planning, performance, surveys and finance in one panel instead of spreadsheets.',
+        title: 'OSGB Software — OHS Service Provider Management | Doveify', // SEO-1
+        description: 'OSGB management software whose source code you own. Designed by an OHS specialist working in an OSGB since 2015.', // SEO-1 (≤140)
         ogImage: '/og/osgb-yonetim-en.png'
     },
     forWhom: {

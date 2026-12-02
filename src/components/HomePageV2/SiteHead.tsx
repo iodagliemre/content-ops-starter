@@ -1,6 +1,7 @@
 import Head from 'next/head';
-import { LOCALES, OG_LOCALE, SITE_URL, DEFAULT_LOCALE } from '../../../content/locale';
-import { organization, THEME_COLOR } from '../../../content/meta';
+import { HREFLANG, LOCALES, OG_LOCALE, SITE_URL, DEFAULT_LOCALE } from '../../../content/locale';
+import { THEME_COLOR } from '../../../content/meta';
+import { graph } from '../../utils/jsonld';
 import { useDict, useLocale, usePaths } from './locale';
 
 /**
@@ -12,6 +13,7 @@ import { useDict, useLocale, usePaths } from './locale';
  *
  * PAKET-P6: locale, meta copy and the page's URL in each language come from LocaleProvider (`paths`).
  * Case pages override title/description/OG image and add their own JSON-LD (`extraJsonLd`).
+ * SEO-1: hreflang tr-TR / en / x-default (TR); JSON-LD is a single `@graph` (src/utils/jsonld.ts).
  */
 export default function SiteHead({
     title,
@@ -33,26 +35,8 @@ export default function SiteHead({
     const pageDescription = description ?? meta.description;
     const url = SITE_URL + paths[locale];
     const ogImage = SITE_URL + (ogImagePath ?? meta.ogImage);
-    const jsonLd = [
-        {
-            '@context': 'https://schema.org',
-            '@type': 'Organization',
-            name: organization.legalName,
-            alternateName: organization.name,
-            url: SITE_URL + '/',
-            logo: SITE_URL + organization.logo,
-            sameAs: organization.sameAs,
-            contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: organization.email }
-        },
-        {
-            '@context': 'https://schema.org',
-            '@type': 'WebSite',
-            name: organization.name,
-            url: SITE_URL + '/',
-            inLanguage: LOCALES
-        },
-        ...extraJsonLd
-    ];
+    // SEO-1: one JSON-LD document, `@graph` = Organization+ProfessionalService, Person, WebSite + the page's own nodes.
+    const jsonLd = graph(extraJsonLd);
 
     return (
         <Head>
@@ -72,7 +56,7 @@ export default function SiteHead({
                 <>
                     <link rel="canonical" href={url} />
                     {LOCALES.map((l) => (
-                        <link key={`alternate-${l}`} rel="alternate" hrefLang={l} href={SITE_URL + paths[l]} />
+                        <link key={`alternate-${l}`} rel="alternate" hrefLang={HREFLANG[l]} href={SITE_URL + paths[l]} />
                     ))}
                     <link rel="alternate" hrefLang="x-default" href={SITE_URL + paths[DEFAULT_LOCALE]} />
                 </>

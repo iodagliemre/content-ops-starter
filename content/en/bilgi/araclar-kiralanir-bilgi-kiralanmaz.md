@@ -1,7 +1,7 @@
 ---
 slug: araclar-kiralanir-bilgi-kiralanmaz
 title: Tools are rented, knowledge should not be: who keeps your institutional memory?
-description: The hidden loss of SaaS: a business's knowledge and process memory build up inside someone else's product. What is lost, and how to protect it.
+description: The hidden loss of SaaS: business knowledge and process memory build up in someone else's product. What is lost, and how to protect it.
 date: 2026-11-15
 system: kendi-yaziliminiz
 readMin: 5

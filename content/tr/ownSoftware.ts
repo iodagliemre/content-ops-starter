@@ -5,7 +5,7 @@ import { contactForWork } from '../locale';
 
 export const ownSoftware: OwnSoftwareContent = {
     meta: {
-        title: 'Kendi Yazılımınızı Yaptırın — Özel Yazılım | Doveify',
+        title: 'Özel Yazılım Yaptırmak — Kodu Size Ait Sistemler | Doveify', // SEO-1
         description: 'Yazılım yaptırma: kiralık araçlar yerine işletmenize ait sistem. İşletmeye özel yazılım geliştirme; kod, veri ve altyapı sizin.',
         ogImage: '/og/kendi-yaziliminiz.png'
     },

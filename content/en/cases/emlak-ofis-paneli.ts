@@ -12,8 +12,8 @@ export const emlakOfisPaneli: CaseContent = {
     liveUrl: 'https://emlak.doveify.io/giris',
     image: sysImg('emlak-ofis-paneli', 'hero.webp', 1358, 905, 'Real Estate Office Panel — Today screen'),
     meta: {
-        title: 'Real Estate Office Panel — Real Estate Software | Doveify',
-        description: 'Real estate software: portfolio, client and appointment tracking for offices with 1–10 agents. Excel import, the same panel on phone and computer.',
+        title: 'Real Estate Office Software — Portfolio & Clients | Doveify', // SEO-1
+        description: 'Real estate office software: portfolio, client and appointment tracking for offices with 1–10 agents. Excel import; works on phones too.', // SEO-1 (≤140)
         ogImage: '/og/emlak-ofis-paneli-en.png'
     },
     forWhom: {

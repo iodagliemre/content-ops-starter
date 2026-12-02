@@ -15,6 +15,9 @@ export const SITE_URL = 'https://doveify.io';
 export const LOCALE_PATH: Localized<string> = { tr: '/', en: '/en/' };
 
 /** Open Graph dil kodu (dilden bağımsız sabit; P6'da meta sözlüğünden buraya alındı). */
+/** SEO-1: hreflang values (tr → tr-TR; en stays plain `en`: target markets UAE + GB, not en-GB). */
+export const HREFLANG: Localized<string> = { tr: 'tr-TR', en: 'en' };
+
 export const OG_LOCALE: Localized<string> = { tr: 'tr_TR', en: 'en_GB' };
 
 /** PAKET-P6 B1: vaka sayfaları (kurduğumuz sistemler) ve dillere göre yolları. */

@@ -1,7 +1,7 @@
 import { Fragment } from 'react';
 import classNames from 'classnames';
 import { useDict, useLocale, usePaths } from './locale';
-import { LOCALES } from '../../../content/locale';
+import { HREFLANG, LOCALES } from '../../../content/locale';
 
 /**
  * PAKET-P5-SEO-META-DIL G2. `TR | EN`: 500 12px uppercase .12em, active white, inactive secondary, a
@@ -23,7 +23,7 @@ export default function LangSwitch({ className }: { className?: string }) {
                     {index > 0 && <span aria-hidden="true" className="h-3 w-px bg-v2-border" />}
                     <a
                         href={paths[l]}
-                        hrefLang={l}
+                        hrefLang={HREFLANG[l]}
                         lang={l}
                         aria-current={l === locale ? 'page' : undefined}
                         className={l === locale ? 'text-white' : 'text-v2-text-secondary transition-colors hover:text-white'}

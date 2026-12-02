@@ -1,0 +1,32 @@
+# Doveify
+
+> Doveify (DOVEIFYIO AI SOLUTIONS LTD; İstanbul ve Londra) işletmelere özel yazılım, kurumsal uygulama ve yapay zekâ sistemleri kurar. Kod, veri ve altyapı müşteriye aittir; Doveify SaaS satmaz. Site Türkçe (ana dil) ve İngilizcedir.
+
+İletişim: emre@doveify.io · https://doveify.io/iletisim/ · İngilizce: https://doveify.io/en/
+
+## Kurduğumuz sistemler
+
+- [Clinic OS](https://doveify.io/sistemler/clinic-os/): Klinik yönetim yazılımı; randevu, hasta kaydı, faturalama ve WhatsApp iletişimi tek ekranda.
+- [Broker's Brain](https://doveify.io/sistemler/brokers-brain/): Emlak ofisleri için WhatsApp talep yönetimi ve yapay zekâ CRM'i.
+- [Emlak Ofis Paneli](https://doveify.io/sistemler/emlak-ofis-paneli/): 1–10 danışmanlı emlak ofisleri için portföy, müşteri ve randevu takibi.
+- [OSGB Yönetim](https://doveify.io/sistemler/osgb-yonetim/): OSGB yazılımı; firma, doküman, İSG Katip atama planlama, performans, anket ve finans tek panelde.
+- [Kuru Temizleme Paneli](https://doveify.io/sistemler/kuru-temizleme/): Kuru temizleme programı; sipariş, müşteri, tahsilat ve rapor yönetimi (prototip).
+- [TurkİSG AI](https://doveify.io/sistemler/turkisg-ai/): Türk mevzuatıyla eğitilmiş iş güvenliği yapay zekâ asistanı.
+
+## Hizmet
+
+- [Kendi Yazılımınız](https://doveify.io/kendi-yaziliminiz/): Kiralık araçlar yerine işletmeye ait, özel yazılım yaptırma.
+
+## Bilgi Bankası
+
+- [SaaS mı, özel yazılım mı?](https://doveify.io/bilgi-bankasi/saas-mi-ozel-yazilim-mi/): Hazır abonelik yazılımı ile işletmeye özel sistem arasındaki fark ve karar ölçütleri.
+- [Araçlar kiralanır, bilgi kiralanmaz](https://doveify.io/bilgi-bankasi/araclar-kiralanir-bilgi-kiralanmaz/): SaaS kullanırken kurumsal hafızanın nerede biriktiği ve nasıl korunacağı.
+- [Her işletmenin kendi yapay zekâsı olmalı mı?](https://doveify.io/bilgi-bankasi/isletmenin-kendi-yapay-zekasi/): Genel sohbet botu ile işletmenin verisini öğrenen yapay zekâ arasındaki fark.
+- [Kendi yazılımınızı yaptırmadan önce sorulacak 7 soru](https://doveify.io/bilgi-bankasi/kendi-yaziliminizi-yaptirmadan-once/): Kapsam, sahiplik, bakım, veri, süre ve maliyet için karar listesi.
+- [Excel'den sisteme geçiş](https://doveify.io/bilgi-bankasi/excelden-sisteme-gecis/): Küçük işletmeler için adım adım geçiş yol haritası.
+
+## English
+
+- [Systems we built](https://doveify.io/en/): Clinic OS, Broker's Brain, Real Estate Office Panel, OSGB Management, Dry Cleaning Panel, TurkİSG AI.
+- [Your own software](https://doveify.io/en/your-own-software/): Custom software the business owns.
+- [Knowledge Base](https://doveify.io/en/knowledge-base/): The five articles above in English.

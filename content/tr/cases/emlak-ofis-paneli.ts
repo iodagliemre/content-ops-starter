@@ -13,8 +13,8 @@ export const emlakOfisPaneli: CaseContent = {
     liveUrl: 'https://emlak.doveify.io/giris',
     image: sysImg('emlak-ofis-paneli', 'hero.webp', 1358, 905, 'Emlak Ofis Paneli — Bugün ekranı'),
     meta: {
-        title: 'Emlak Ofis Paneli — Emlak Yazılımı | Doveify',
-        description: 'Emlak yazılımı: 1–10 danışmanlı ofisler için portföy, müşteri ve randevu takibi. Excel aktarımlı emlak ofis programı, telefonda ve bilgisayarda.',
+        title: 'Emlak Ofisi Programı — Portföy ve Müşteri Takibi | Doveify', // SEO-1
+        description: 'Emlak ofisi programı: 1–10 danışmanlı ofisler için portföy, müşteri ve randevu takibi. Excel\'den aktarım, telefonda da aynı panel.', // SEO-1 (≤140)
         ogImage: '/og/emlak-ofis-paneli.png'
     },
     forWhom: {
