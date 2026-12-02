@@ -12,8 +12,8 @@ export const kuruTemizleme: CaseContent = {
     liveUrl: 'https://kurutemizleme-proto.netlify.app/',
     image: sysImg('kuru-temizleme', 'hero.webp', 1328, 885, 'Dry Cleaning Panel — reports screen'),
     meta: {
-        title: 'Dry Cleaning Panel — Dry Cleaning Software | Doveify',
-        description: 'Dry cleaning software: orders, customers, payments and reports in one panel. A dry cleaning and laundry system, built for each business.',
+        title: 'Dry Cleaning Software — Orders and Payments | Doveify', // SEO-1
+        description: 'Dry cleaning software: orders, customers, payments and reports in one panel. For dry cleaners and laundries, built for each business.', // SEO-1 (≤140)
         ogImage: '/og/kuru-temizleme-en.png'
     },
     forWhom: {

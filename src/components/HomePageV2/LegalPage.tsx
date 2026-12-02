@@ -3,6 +3,7 @@ import SubPage from './SubPage';
 import { PRIVACY_PATH, type Locale } from '../../../content/locale';
 import type { Dict } from '../../../content/dict';
 import type { LegalPageContent } from '../../../content/legal';
+import { breadcrumb } from '../../utils/jsonld';
 
 /**
  * PAKET-P7 G2. /gizlilik/ and /en/privacy/: editorial template — H1 300 40px, H2 400 22px, body 400 16px
@@ -28,7 +29,7 @@ function linkify(line: string): ReactNode {
 export default function LegalPage({ locale, dict, content }: { locale: Locale; dict: Dict; content: LegalPageContent }) {
     const { document } = content;
     return (
-        <SubPage locale={locale} dict={dict} paths={PRIVACY_PATH} meta={content.meta}>
+        <SubPage locale={locale} dict={dict} paths={PRIVACY_PATH} meta={content.meta} jsonLd={[breadcrumb(locale, [{ name: document.title, path: PRIVACY_PATH[locale] }])]}>
             <article lang={locale} className="v2-legal mx-auto max-w-[760px] px-6 pb-24 pt-10 lg:pb-32 lg:pt-16">
                 <h1 className="text-[32px] font-light leading-[1.15] text-white lg:text-[40px]">{document.title}</h1>
                 <p className="mt-4 text-[14px] font-normal text-v2-text-secondary">{document.updated}</p>

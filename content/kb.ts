@@ -7,6 +7,8 @@ import type { Localized } from './locale';
 export type KbUi = {
     meta: { title: string; description: string; ogImage: string };
     eyebrow: string;
+    /** SEO-1 breadcrumb label. */
+    titleShort: string;
     title: string;
     readMin: (n: number) => string;
     relatedSystem: string;
@@ -23,6 +25,7 @@ export const KB_UI: Localized<KbUi> = {
             ogImage: '/og/bilgi-bankasi.png'
         },
         eyebrow: 'BİLGİ BANKASI',
+        titleShort: 'Bilgi Bankası',
         title: 'Sahiplik, sistemler ve işletmenin yapay zekâsı.',
         readMin: (n) => `${n} dk okuma`,
         relatedSystem: 'İlgili sistem',
@@ -37,6 +40,7 @@ export const KB_UI: Localized<KbUi> = {
             ogImage: '/og/bilgi-bankasi-en.png'
         },
         eyebrow: 'KNOWLEDGE BASE',
+        titleShort: 'Knowledge Base',
         title: "Ownership, systems and the business's own AI.",
         readMin: (n) => `${n} min read`,
         relatedSystem: 'Related system',

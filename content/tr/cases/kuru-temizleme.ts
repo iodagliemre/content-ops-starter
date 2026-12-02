@@ -14,8 +14,8 @@ export const kuruTemizleme: CaseContent = {
     liveUrl: 'https://kurutemizleme-proto.netlify.app/',
     image: sysImg('kuru-temizleme', 'hero.webp', 1328, 885, 'Kuru Temizleme Paneli — Raporlar ekranı'),
     meta: {
-        title: 'Kuru Temizleme Paneli — Kuru Temizleme Yazılımı | Doveify',
-        description: 'Kuru temizleme yazılımı: sipariş, müşteri, tahsilat ve rapor yönetimi tek panelde. Kuru temizleme ve çamaşırhane programı, işletmeye özel kurulum.',
+        title: 'Kuru Temizleme Programı — Sipariş ve Tahsilat | Doveify', // SEO-1
+        description: 'Kuru temizleme programı: sipariş, müşteri, tahsilat ve rapor yönetimi tek panelde. Kuru temizleme ve çamaşırhaneler için.', // SEO-1 (≤140)
         ogImage: '/og/kuru-temizleme.png'
     },
     forWhom: {

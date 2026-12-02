@@ -3,8 +3,7 @@ import type { MetaContent } from '../meta';
 import { organization } from '../meta';
 
 export const meta: MetaContent = {
-    title: 'Doveify — Dijital Zekâ. Gerçek Etki.',
-    description:
-        "Kuruma özel uygulama, sistem ve yapay zekâ geliştiriyoruz. Clinic OS, Broker's Brain, OSGB Web, TurkISG AI: kurduğumuz sistemler. Kiralamayın, sahip olun.",
+    title: 'Doveify — Özel Yazılım ve Yapay Zekâ Sistemleri | İstanbul', // SEO-1
+    description: 'Kodu, verisi ve altyapısı size ait özel yazılım. OSGB, klinik, emlak ve kuru temizleme için kurulu sistemler. İstanbul ve Londra.', // SEO-1 (≤140)
     ogImage: '/og/og-home.png'
 };

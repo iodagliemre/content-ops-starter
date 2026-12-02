@@ -12,8 +12,8 @@ export const clinicOs: CaseContent = {
     liveUrl: 'https://clinic.doveify.io', // PAKET-P8 G1
     image: sysImg('clinic-os', 'hero.webp', 1596, 1064, 'Clinic OS yönetim paneli, dizüstü bilgisayar ekranında'), // PAKET-P8 G7
     meta: {
-        title: 'Clinic OS — Klinik Yönetim Yazılımı | Doveify', // PAKET-P8 G2
-        description: 'Klinik yönetim yazılımı: randevu, hasta kaydı, faturalama ve WhatsApp iletişimi tek yerde. Klinik randevu programı, kliniğin kendi altyapısında.',
+        title: 'Klinik Yönetim Yazılımı ve Randevu Programı | Clinic OS', // SEO-1
+        description: 'Randevu, hasta kaydı, tahsilat ve WhatsApp iletişimi tek ekranda. Aylık abonelik yok, sistem kliniğinize ait.', // SEO-1 (≤140)
         ogImage: '/og/clinic-os.png'
     },
     forWhom: {

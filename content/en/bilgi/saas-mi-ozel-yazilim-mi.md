@@ -1,7 +1,7 @@
 ---
 slug: saas-mi-ozel-yazilim-mi
 title: SaaS or custom software? The right model for your business
-description: The difference between an off-the-shelf subscription and a system built for your business; when each one makes sense and what to look at when you decide.
+description: The difference between an off-the-shelf subscription and a system built for your business; when each makes sense and what to weigh.
 date: 2026-11-15
 system: kendi-yaziliminiz
 readMin: 6

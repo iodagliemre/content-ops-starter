@@ -9,6 +9,7 @@ import { CASE_PATH, OWN_SOFTWARE_PATH, SITE_URL, contactForWork, type Locale } f
 import type { Dict } from '../../../content/dict';
 import { CASE_UI, type CaseContent, type CaseImage } from '../../../content/cases';
 import type { RelatedLink } from '../../utils/case-props';
+import { breadcrumb, orgRef } from '../../utils/jsonld';
 
 /**
  * PAKET-P6 B2 → PAKET-P8 G2. System intro page ("kurduğumuz sistem"): same Nav / Footer / FinalCta as the
@@ -18,6 +19,7 @@ import type { RelatedLink } from '../../utils/case-props';
  * Clinic OS / Broker's Brain only] → Sahiplik kutusu → SSS → İlgili okumalar → Final CTA.
  * Motion: the hero fades up once (.v2-fade-up); everything else is static. No icons.
  * JSON-LD: SoftwareApplication + FAQPage.
+ * SEO-1: SoftwareApplication `provider` → #org; BreadcrumbList. H1 stays the system name (Emre 02.12.2026: keyword H1 → CD).
  */
 const FRAME = 'flex aspect-[3/2] w-full flex-col overflow-hidden rounded-lg border border-v2-border bg-v2-bg-base';
 
@@ -36,7 +38,8 @@ export default function CasePage({ locale, dict, content, related }: { locale: L
         operatingSystem: 'Web',
         image: SITE_URL + content.image.src,
         screenshot: content.screens.map((s) => SITE_URL + s.src),
-        creator: { '@type': 'Organization', name: 'DOVEIFYIO AI SOLUTIONS LTD', url: SITE_URL + '/' }
+        creator: { '@type': 'Organization', name: 'DOVEIFYIO AI SOLUTIONS LTD', url: SITE_URL + '/' },
+        provider: orgRef // SEO-1; no `offers` until a price is given
     };
     const faqPage = {
         '@context': 'https://schema.org',
@@ -47,7 +50,7 @@ export default function CasePage({ locale, dict, content, related }: { locale: L
 
     return (
         <LocaleProvider locale={locale} dict={dict} paths={paths}>
-            <SiteHead title={content.meta.title} description={content.meta.description} ogImage={content.meta.ogImage} extraJsonLd={[software, faqPage]} />
+            <SiteHead title={content.meta.title} description={content.meta.description} ogImage={content.meta.ogImage} extraJsonLd={[software, faqPage, breadcrumb(locale, [{ name: content.name, path: paths[locale] }])]} />
             <div className="v2-root min-h-screen overflow-x-hidden bg-v2-bg-base text-v2-text-primary">
                 <Nav />
                 <main>

@@ -15,6 +15,7 @@ export const organization = {
     name: 'Doveify',
     logo: '/favicon.svg',
     email: 'emre@doveify.io',
+    telephone: '+90 542 805 08 15', // SEO-1
     sameAs: ['https://www.linkedin.com/company/doveify', 'https://instagram.com/doveify.io']
 } as const;
 

@@ -13,8 +13,8 @@ export const brokersBrain: CaseContent = {
     liveUrl: 'https://brokerbrain.doveify.io', // PAKET-P8 G1
     image: { ...sysImg('brokers-brain', 'hero.webp', 1600, 1067, "Broker's Brain — lead dashboard"), srcSet: '/products/brokers-brain.webp 1200w, /systems/brokers-brain/hero.webp 1600w' }, // PAKET-P8 G7
     meta: {
-        title: 'Broker\'s Brain — Real Estate WhatsApp CRM | Doveify', // PAKET-P8 G2
-        description: 'Real estate CRM: collects WhatsApp leads, qualifies them with AI and routes them to the right broker. WhatsApp automation for real estate agencies.',
+        title: 'Broker\'s Brain — WhatsApp AI CRM for Real Estate in Dubai', // SEO-1
+        description: 'WhatsApp-first AI CRM for real estate agencies in the UAE: collects leads, qualifies them with AI, routes them to the right broker.', // SEO-1 (≤140)
         ogImage: '/og/brokers-brain-en.png'
     },
     forWhom: {

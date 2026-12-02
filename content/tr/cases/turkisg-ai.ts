@@ -14,8 +14,8 @@ export const turkisgAi: CaseContent = {
     extraLink: { label: 'ÜCRETSİZ DENE →', href: 'https://app.turkisgai.doveify.io' },
     image: sysImg('turkisg-ai', 'hero.webp', 843, 562, 'TurkİSG AI — fotoğraftan tehlike analizi'),
     meta: {
-        title: 'TurkİSG AI — İSG Yapay Zekâ Asistanı | Doveify',
-        description: 'İSG yapay zekâ asistanı: mevzuat soru-cevap, fotoğraftan tehlike analizi ve DÖF raporu, deneme sınavları. Türk mevzuatıyla eğitilmiş İSG yazılımı.',
+        title: 'TurkİSG AI — İş Güvenliği Yapay Zekâ Asistanı | Doveify', // SEO-1
+        description: 'İş güvenliği yapay zekâ asistanı: mevzuat soru-cevap, fotoğraftan tehlike analizi ve DÖF raporu, deneme sınavları, kontrol listeleri.', // SEO-1 (≤140)
         ogImage: '/og/turkisg-ai.png'
     },
     forWhom: {

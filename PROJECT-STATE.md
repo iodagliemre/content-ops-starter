@@ -64,23 +64,22 @@
 - İletişim formu yalnız Resend ile emre@doveify.io'ya; `RESEND_API_KEY` + `RESEND_FROM` Netlify'da (Emre 05.11.2026). Netlify Forms fallback'i yok; site formu verisi saklanmaz (gizlilik §5/§7a).
 
 ## Son Paket
-- **P8** — `paketler/PAKET-P8-SISTEM-SAYFALARI-BILGI-BANKASI.md`. Rapor: RAPOR-P8.md. Commit'lenmedi.
-- **Yeni sayfalar (TR+EN, 26):** 6 sistem tanıtım sayfası (`/sistemler/<slug>/`, `/en/systems/<en-slug>/`; Clinic OS ve Broker's Brain yeni şablona geçti),
-  `/kendi-yaziliminiz/` + `/en/your-own-software/`, `/bilgi-bankasi/` + `/en/knowledge-base/` + 5+5 yazı. Eski Stackbit blog `_legacy/`'de, `/blog/*` → 301 `/bilgi-bankasi/`.
-- **Şablon:** hero `CANLI`/`PROTOTİP` + `SİSTEMİ İNCELE →` (canlı uygulama) + `BENZERİNİ İSTEYİN →` (`/iletisim/?calisma=<slug>`, form önseçili + e-postada sistem satırı) · Ekranlar rail · Rakamlar · Sahiplik kutusu · SSS (FAQPage) · İlgili okumalar.
-- **Nav (P8 ek):** 7. link `Bilgi Bankası` / EN `Knowledge` (Çalışmalar–İletişim arası, overlay dahil); tam nav ≥1280, gap 24; marka–ilk link arası TR 57 / EN 42px.
-- **Homepage:** carousel 6 kart (Clinic OS merkez, index 0), kart CTA'ları iç sayfaya; Sahiplik altı ve Çalışmalar yanı 2 text link; footer 6 sistem + 2 link.
-- **SEO:** title ≤60 / description ≤155 ölçüldü; JSON-LD SoftwareApplication / Service / Article / FAQPage; sitemap `scripts/sitemap.js` ile `prebuild`'de (32 URL); OG `scripts/og.py`.
-- **Görseller:** `public/systems/<slug>/`; kişisel veriler kapatıldı (kuru temizleme müşteri adları/telefonları ve Raporlar'daki tüm tutarlar, hesap e-postaları).
-- tsc/build/lint 0; 26 yeni yol 200; yatay taşma yok. Lighthouse mobil A11y 96 / BP 100 / SEO 100; Perf 79–92 **geçersiz ortamda** (CPU kıyas çoğu <1200, Chrome açık) — yeniden ölçülecek.
+- **SEO-1** (teknik SEO + GEO, Faz 1) — branch `feature/SEO-1-teknik-temel` (Emre). Rapor: RAPOR-DOVEIFY-IO.md "PAKET SEO-1". Commit'lenmedi, commit'e hazır.
+- Title ≤60 / meta ≤140 (32 sayfa); hreflang `tr-TR` / `en` / `x-default`; her sayfada tek JSON-LD `@graph` (Organization+ProfessionalService, Person, WebSite + sayfa düğümleri + BreadcrumbList; `offers` yok);
+  sitemap `lastmod` = kaynak dosyaların son commit tarihi (`git log`, salt-okunur), git yoksa `lastmod` yazılmaz (yazılar kendi `date`'i); `public/llms.txt`.
+- H1'ler değişmedi: anahtar kelimeli H1 denendi (sistem sayfalarında 10/12 kapıyı geçmedi), Emre kararıyla hepsi sistem adına döndü; 12 sayfa × 375/1280 hero ölçümü SEO-1 öncesiyle 24/24 aynı.
+- tsc/build/lint 0; JSON-LD 32/32 parse; fiyat yer tutucusu için `git grep` eşleşme yok (exit 1).
+- Önceki paket: **P8** (6 sistem sayfası, Kendi Yazılımınız, Bilgi Bankası, nav'a Bilgi Bankası) — `87115c8`'de commit'li, RAPOR-P8.md.
 
 ## Sonraki Adım
-1. **Emre:** RAPOR-P8 "Bekleyen kararlar" (özellikle OSGB canlı sitesinin "SaaS" dili; kuru temizleme tutarları kapatıldı) → commit+push → preview.
-2. **Emre:** geçerli ortamda Lighthouse (adaptör takılı, Chrome kapalı): `/`, `/sistemler/osgb-yonetim/`, bir Bilgi Bankası yazısı, 3'er koşum.
-3. Yayın sonrası Search Console: sitemap + RAPOR-P8'deki URL listesi için "Dizine eklenmesini iste".
-4. CD final tam-sayfa QA (LOCK v0.7 yeni şablonlar + 2 text link) → Faz 5.
+1. **Emre:** SEO-1 commit `seo: SEO-1 teknik temel` → preview/deploy → `sitemap.xml`'de `<lastmod>` kontrolü (Netlify sığ klon ise sistem sayfalarında olmaz; fallback, hata değil).
+2. **CD:** H1 anahtar kelimesi (ana sayfa + 12 sistem sayfası) — mevcut H1 stili mobilde satıra 16–18 karakter alıyor, anahtar kelimeli H1 hero'yu +75–252px büyütüyor; yerleşim/stil kararı, ayrı paket.
+3. Yayından sonra: Rich Results Test (RAPOR-DOVEIFY-IO listesi), Search Console'a sitemap.
+4. SEO Faz 2 (URL/301, `/emre-dagli/`, görünür yazar satırı) — ayrı paket.
+5. Önceki açıklar: RAPOR-P8 bekleyen kararlar (OSGB canlı sitesinin "SaaS" dili, SSS taslakları, EN çeviriler), geçerli ortamda Lighthouse.
 
 Açık kalanlar:
+- **SEO-1:** fiyat (`offers`) · kuru temizleme adı · Person `sameAs` (kişisel LinkedIn) · alt alan adları bu repoda değil.
 - **RAPOR-P8:** SSS cevap taslakları ve stack/süreç maddeleri Emre onayı · EN çeviriler · arama kelimesinin tanımda geçmemesi · "kurduğumuz sistem" etiketi · Clinic OS hero kaynağının çözünürlüğü.
 - **RAPOR-P7 bekleyen kararlar:** nav <1280 hamburger (P8'de eşik 1180 → 1280) · gizlilik §2a'da site formu için sektör/çalışma alanları yok (P8 ile e-postaya "ilgilenilen sistem" de eklendi) ·
   EN gizlilik çevirisi Emre onayı · ikinci WhatsApp numarasında mesaj yok.
