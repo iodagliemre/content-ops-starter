@@ -3,154 +3,168 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://doveify.io/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/"/>
   </url>
   <url>
     <loc>https://doveify.io/en/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/"/>
   </url>
   <url>
+    <loc>https://doveify.io/sistemler/isg-uzaktan-egitim/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/sistemler/isg-uzaktan-egitim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/systems/ohs-online-training/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/sistemler/isg-uzaktan-egitim/"/>
+  </url>
+  <url>
+    <loc>https://doveify.io/en/systems/ohs-online-training/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/sistemler/isg-uzaktan-egitim/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/systems/ohs-online-training/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/sistemler/isg-uzaktan-egitim/"/>
+  </url>
+  <url>
     <loc>https://doveify.io/sistemler/clinic-os/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/sistemler/clinic-os/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/systems/clinic-os/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/sistemler/clinic-os/"/>
   </url>
   <url>
     <loc>https://doveify.io/en/systems/clinic-os/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/sistemler/clinic-os/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/systems/clinic-os/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/sistemler/clinic-os/"/>
   </url>
   <url>
     <loc>https://doveify.io/sistemler/brokers-brain/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/sistemler/brokers-brain/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/systems/brokers-brain/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/sistemler/brokers-brain/"/>
   </url>
   <url>
     <loc>https://doveify.io/en/systems/brokers-brain/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/sistemler/brokers-brain/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/systems/brokers-brain/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/sistemler/brokers-brain/"/>
   </url>
   <url>
     <loc>https://doveify.io/sistemler/emlak-ofis-paneli/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/sistemler/emlak-ofis-paneli/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/systems/real-estate-office-panel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/sistemler/emlak-ofis-paneli/"/>
   </url>
   <url>
     <loc>https://doveify.io/en/systems/real-estate-office-panel/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/sistemler/emlak-ofis-paneli/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/systems/real-estate-office-panel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/sistemler/emlak-ofis-paneli/"/>
   </url>
   <url>
     <loc>https://doveify.io/sistemler/osgb-yonetim/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/sistemler/osgb-yonetim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/systems/osgb-management/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/sistemler/osgb-yonetim/"/>
   </url>
   <url>
     <loc>https://doveify.io/en/systems/osgb-management/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/sistemler/osgb-yonetim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/systems/osgb-management/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/sistemler/osgb-yonetim/"/>
   </url>
   <url>
     <loc>https://doveify.io/sistemler/kuru-temizleme/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/sistemler/kuru-temizleme/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/systems/dry-cleaning-panel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/sistemler/kuru-temizleme/"/>
   </url>
   <url>
     <loc>https://doveify.io/en/systems/dry-cleaning-panel/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/sistemler/kuru-temizleme/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/systems/dry-cleaning-panel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/sistemler/kuru-temizleme/"/>
   </url>
   <url>
     <loc>https://doveify.io/sistemler/turkisg-ai/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/sistemler/turkisg-ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/systems/turkisg-ai/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/sistemler/turkisg-ai/"/>
   </url>
   <url>
     <loc>https://doveify.io/en/systems/turkisg-ai/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/sistemler/turkisg-ai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/systems/turkisg-ai/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/sistemler/turkisg-ai/"/>
   </url>
   <url>
     <loc>https://doveify.io/kendi-yaziliminiz/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/kendi-yaziliminiz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/your-own-software/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/kendi-yaziliminiz/"/>
   </url>
   <url>
     <loc>https://doveify.io/en/your-own-software/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/kendi-yaziliminiz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/your-own-software/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/kendi-yaziliminiz/"/>
   </url>
   <url>
     <loc>https://doveify.io/bilgi-bankasi/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/bilgi-bankasi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/knowledge-base/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/bilgi-bankasi/"/>
   </url>
   <url>
     <loc>https://doveify.io/en/knowledge-base/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/bilgi-bankasi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/knowledge-base/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/bilgi-bankasi/"/>
   </url>
   <url>
     <loc>https://doveify.io/iletisim/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/iletisim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/iletisim/"/>
   </url>
   <url>
     <loc>https://doveify.io/en/contact/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/iletisim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/iletisim/"/>
   </url>
   <url>
     <loc>https://doveify.io/gizlilik/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/gizlilik/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/gizlilik/"/>
   </url>
   <url>
     <loc>https://doveify.io/en/privacy/</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="tr-TR" href="https://doveify.io/gizlilik/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://doveify.io/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://doveify.io/gizlilik/"/>

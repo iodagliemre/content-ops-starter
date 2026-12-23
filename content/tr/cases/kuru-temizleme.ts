@@ -1,5 +1,5 @@
 // PAKET-P8 G3 3.5: Kuru Temizleme Paneli tanıtım sayfası (TR). Metin brief'ten; "Ne yapar" maddeleri Emre'nin verdiği
-// prototip ekranlarıyla (Siparişler, Müşteriler, Raporlar, Ürünler — 15.11.2026) doğrulandı: brief'teki "PWA" maddesi
+// program ekranlarıyla (Siparişler, Müşteriler, Raporlar, Ürünler — 15.11.2026) doğrulandı: brief'teki "PWA" maddesi
 // ekranlarda doğrulanamadığı için çıkarıldı, ekranlarda görülen "Ürün ve fiyat matrisi" eklendi (RAPOR-P8).
 import type { CaseContent } from '../../cases';
 import { sysImg } from '../../cases';
@@ -9,13 +9,14 @@ export const kuruTemizleme: CaseContent = {
     slug: 'kuru-temizleme',
     eyebrow: 'KURDUĞUMUZ SİSTEM',
     name: 'Kuru Temizleme Paneli',
-    definition: 'Kuru temizleme işletmeleri için sipariş, müşteri, tahsilat ve rapor yönetimi — telefonda çalışan tek panel.',
-    status: 'prototype',
+    h1: 'Kuru Temizleme Programı', // SEO-2 (1280'de 2 satır, Emre onayı 23.12.2026)
+    definition: 'Sipariş, müşteri, tahsilat ve raporu tek ekranda toplayan kuru temizleme programı. Telefonda çalışır, kodu ve verisi size aittir.', // SEO-2
+    status: 'live',
     liveUrl: 'https://kurutemizleme-proto.netlify.app/',
     image: sysImg('kuru-temizleme', 'hero.webp', 1328, 885, 'Kuru Temizleme Paneli — Raporlar ekranı'),
     meta: {
         title: 'Kuru Temizleme Programı — Sipariş ve Tahsilat | Doveify', // SEO-1
-        description: 'Kuru temizleme programı: sipariş, müşteri, tahsilat ve rapor yönetimi tek panelde. Kuru temizleme ve çamaşırhaneler için.', // SEO-1 (≤140)
+        description: 'Kuru temizleme programı: tek ödeme, aylık abonelik yok. Sipariş, müşteri, tahsilat ve rapor tek panelde; kod ve veri sizin.', // SEO-2 (≤140)
         ogImage: '/og/kuru-temizleme.png'
     },
     forWhom: {
@@ -33,7 +34,22 @@ export const kuruTemizleme: CaseContent = {
             { title: 'Müşteri kartı', description: 'Ad, telefon veya müşteri numarasıyla arama; müşteri türleri, bölgeler ve bakiye.' },
             { title: 'Tahsilat ve borç takibi', description: 'Nakit, kart ve havale tahsilatı; açık alacak ve borçlu müşteriler.' },
             { title: 'Günlük / aylık rapor', description: 'Ciro, sipariş ve parça sayısı; gün, kategori, ürün, müşteri türü ve personele göre.' },
-            { title: 'Ürün ve fiyat matrisi', description: 'Ürün tanımları ve müşteri türüne göre fiyatlar.' }
+            { title: 'Ürün ve fiyat matrisi', description: 'Ürün tanımları ve müşteri türüne göre fiyatlar.' },
+            { title: 'Fiş ve etiket basma', description: 'Sipariş fişi ve ürün etiketi programdan basılır.' },
+            { title: 'Raf takibi', description: 'Siparişin hangi rafta olduğu kaydedilir.' },
+            { title: 'SMS ve WhatsApp bildirimi', description: 'Sipariş durumu müşteriye SMS veya WhatsApp ile bildirilir.' }
+        ]
+    },
+    // SEO-2: metinler Emre (paket SEO-2)
+    offer: {
+        title: 'Fiyat',
+        price: '20.000 TL',
+        priceValue: 20000,
+        items: [
+            { title: 'Tek ödeme', description: 'Program kiralanmaz. Bir kez ödersiniz, sistem işletmenizin olur.' },
+            { title: 'İlk yıl bakım ücretsiz', description: 'Kurulumdan sonraki 12 ay bakım için ücret ödemezsiniz.' },
+            { title: '3 özellik hediye', description: 'İşletmenize özel 3 temel özelliği ücretsiz geliştiriyoruz.' },
+            { title: 'Kod ve veri sizin', description: 'Kod, veri ve altyapı işletmenize teslim edilir.' }
         ]
     },
     screens: [
@@ -44,18 +60,16 @@ export const kuruTemizleme: CaseContent = {
     ],
     tech: { title: 'Teknoloji', items: ['React', 'TypeScript', 'Supabase', 'PWA'] },
     faq: [
+        { q: 'Kuru temizleme programı ne kadar?', a: 'Program 20.000 TL. Tek seferlik ödemedir; ilk yıl bakım ve 3 temel özellik geliştirme bu fiyata dahildir.' },
+        { q: 'Aylık abonelik var mı?', a: 'Hayır. Program bir kez satın alınır. İlk yıl bakım ücretsizdir.' },
+        { q: 'Kiralık programdan farkı ne?', a: 'Kiralık programı ödeme sürdükçe kullanırsınız. Burada kod, veri ve altyapı işletmenizin olur; program kendi logonuz ve kendi adresinizle çalışır.' },
+        { q: 'Hediye edilen 3 özellik neyi kapsar?', a: 'İşletmenizin ihtiyacına göre birlikte belirlenen 3 temel özelliği kapsar. Kapsam sözleşmede yazılır.' },
         {
             q: 'Kuru temizleme için yazılım gerekli mi?',
             a: 'Sipariş fişleri kâğıtta ve borçlar akılda tutuluyorsa evet. Kuru temizleme yazılımı siparişi, teslim durumunu, tahsilatı ve ay sonu raporunu tek yerde tutar; kimin ne kadar borcu olduğu ve ayın cirosu tek ekranda görünür.'
         },
-        {
-            q: 'Sipariş durumu müşteriye bildirilir mi?',
-            a: 'Panelde her siparişin durumu (yıkamada, teslim edilecek, serviste, teslim edildi) izlenir. Müşteriye bildirim akışı işletmeye özel kurulumda kapsama alınır.'
-        },
-        {
-            q: 'Birden fazla şube olur mu?',
-            a: 'Prototip tek şube için kuruldu. Çok şubeli yapı, işletmeye özel kurulumda tasarlanır.'
-        },
+        { q: 'Sipariş durumu müşteriye bildirilir mi?', a: 'Evet. Sipariş durumu müşteriye SMS veya WhatsApp ile bildirilir.' },
+        { q: 'Birden fazla şube olur mu?', a: 'Program tek şube için kuruldu. Çok şubeli yapı, işletmeye özel kurulumda tasarlanır.' },
         {
             q: 'Tablet/telefonda çalışır mı?',
             a: 'Evet. Panel tarayıcıdan açılır; telefon, tablet ve bilgisayarda aynı panel.'

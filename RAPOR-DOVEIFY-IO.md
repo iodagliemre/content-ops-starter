@@ -1,5 +1,71 @@
 # RAPOR-DOVEIFY-IO — doveify.io
 
+## PAKET SEO-2 — dört ürün sayfası (fiyat, anahtar kelime, yeni sayfa)
+
+> 23.12.2026. Paket: `PAKET-SEO-2-DORT-URUN.md` (kesin sürüm). Çalışma `main` üzerinde, commit'lenmedi; branch ve commit Emre'nin.
+> Branch önerisi `feature/SEO-2-dort-urun`, commit önerisi `seo: SEO-2 dort urun sayfasi, fiyat ve anahtar kelime`. `.claude/skills/` ve `skills-lock.json` bu paketin değil, commit'e girmesin.
+
+### YAPILDI
+
+1. **Altyapı:** `CaseContent`'e isteğe bağlı `h1`, `offer`, `relatedSystems`; `CasePage` H1 `h1 ?? name`, "Ne yapar" ile "Ekranlar" arasında Fiyat bölümü (mobil 32px, ≥640 40px), JSON-LD `offers`.
+2. **Kuru temizleme:** H1 `Kuru Temizleme Programı`, tanım, meta description, fiyat 20.000 TL, 4 yeni + 2 değişen SSS, 3 yeni özellik, rozet `CANLI`, `llms.txt`'ten "(prototip)" silindi. EN: rozet `LIVE`, 2 SSS, 3 özellik.
+3. **Emlak:** H1 `Emlak Ofisi Programı`, tanım, "7.500 TL'den başlayan fiyatlarla", 3 yeni SSS.
+4. **OSGB Yönetim:** H1 `OSGB Yönetim Programı`, tanım, fiyat 60.000 TL, 2 yeni SSS; `2.700+ OSGB'lik pazar` TR ve EN'den kaldırıldı.
+5. **Sıra (K8):** kart, footer ve Kendi Yazılımınız listesi tek kaynaktan (`CASE_SLUGS`): İSG Uzaktan Eğitim, OSGB Yönetim, Emlak, Kuru Temizleme, Clinic OS, Broker's Brain, TurkİSG AI.
+6. **İSG Uzaktan Eğitim (TR + EN):** sayfa açık (`content/locale.ts` `ISG_EGITIM_LIVE = true`; `false` yapılırsa sayfa 404 verir ve kart, footer, link, sitemap'ten çıkar). OSGB Yönetim ile karşılıklı link, `llms.txt`, sitemap, OG görselleri.
+   - Ekranlar Emre'nin tanıtım PDF'inden (s.4 panel, s.6 eğitim atama, s.7 içerik yönetimi, s.10 belge) kesildi. PDF'teki ekranlar 3:2'den geniş; kırpmamak için alt kenar sayfa rengine geçişle uzatıldı. Belgede "Doveify Demo OSGB" ve "DENEME — GEÇERSİZ" yazıyor.
+7. **OSGB kart görseli:** `public/products/osgb-yonetim.webp` (sayfadaki dashboard ekranı). Eski `osgb-web.webp` artık kullanılmıyor, silinmedi.
+
+Emre onayı (23.12.2026, "hepsini onaylıyorum"): 1280'de iki satırlı iki H1, OSGB kart görseli, fiş/etiket, raf, SMS/WhatsApp ve emlak fiyat metinleri.
+
+### YAPILMADI
+
+- `osgb.doveify.io` metinleri (ayrı repo). `DESIGN-LOCK.md` değişmedi (Fiyat bölümü ve kart sırası LOCK'a işlenmedi).
+- Lighthouse ölçülmedi.
+
+### BEKLEYEN KARAR (Emre)
+
+1. **Taksit sayısı:** tanıtım PDF'i s.14 "3 taksit" ve "Ocak 2027 sonuna kadar geçerlidir" diyor; site paket gereği 5 taksit yazıyor, tarih yazmıyor. PDF düzeltilmeli ya da site değişmeli.
+2. **Emre onayı bekleyen çeviri:** `content/en/cases/isg-uzaktan-egitim.ts` (tamamı); kuru temizleme EN'de 2 SSS + 3 özellik; EN kart metni "Online training software for OSGBs, installed under their own brand.".
+3. **Kuru temizleme canlı adresi** `kurutemizleme-proto.netlify.app`; rozet CANLI iken adreste "proto" geçiyor.
+4. EN OSGB sayfasında 375'te `Unlimited` rakamı sağ kenara dayanıyor (genişlik 175px, sütun 148px); SEO-2 öncesinden, dokunulmadı.
+5. Ekranlardaki kişi ve firma adları (ör. "Kuzey Yapı İnşaat A.Ş.") demo verisi kabul edildi.
+
+### DOĞRULAMA
+
+| Kontrol | Sonuç |
+|---|---|
+| `npx tsc --noEmit` / `npm run build` / `npm run lint` | exit 0 / 0 / 0 (lint: eski 2 `<img>` uyarısı) |
+| JSON-LD | 34/34 sayfa parse; SSS işaretlemesi görünen metinle aynı |
+| `offers` | Kuru 20000, OSGB 60000 TRY; emlakta `price` yok, `minPrice` 7500; diğer sayfalarda yok |
+| Title ≤60 / meta ≤140 | 34/34 |
+| Sayfalarda `prototip` / `prototype` | yok. Repoda kalan: `cases.ts` rozet tipi ve etiketi (kullanan sistem yok), eski rapor ve belgeler, `heartbeat.svg` |
+| Uzaktan eğitim sayfası | TR ve EN 200, kırık görsel 0, sitemap 34 URL |
+| Kartlar | 7 kart 375 ve 1280'de baştan sona geziliyor |
+| Yatay taşma | değişen sayfalarda sayfa kayması 0 (EN OSGB notu: karar 4) |
+
+**H1 ölçümü (prod build)**
+
+| H1 | 375 satır / hero | 1280 satır / hero | Kapı |
+|---|---|---|---|
+| Kuru Temizleme Programı | 2 / 740px | **2** / 560px | sınırı aştı, Emre onayıyla uygulandı |
+| Emlak Ofisi Programı | 2 / 714px | 1 / 560px | geçti, uygulandı |
+| OSGB Yönetim Programı | 2 / 714px | **2** / 560px | sınırı aştı, Emre onayıyla uygulandı |
+| İSG Uzaktan Eğitim Programı | 2 / 714px | 2 / 560px | geçti, uygulandı |
+
+**Yönetmelik karşılaştırması (2 Nisan 2026, sayı 33212):** resmigazete.gov.tr yanıt vermedi; metin alomaliye.com'daki tam metinden okundu. SSS cevapları uyuşuyor: madde 12 (uzaktan verilebilen konular, kayıt, ileri sarma/sekme, kısa soru), madde 16 (60 puan, en fazla iki sınav daha), madde 7 (işe başlama yüz yüze). Yayından önce resmî sayfadan bir kez bakılması iyi olur.
+
+Ekran: `docs/qa/SEO2-{375,1280}-{kuru,emlak,osgb,isg,kuru-en,osgb-en,isg-en,home}.png`.
+
+### Değişen dosyalar
+
+- **Yeni:** `content/{tr,en}/cases/isg-uzaktan-egitim.ts`, `src/pages/sistemler/isg-uzaktan-egitim.tsx`, `src/pages/en/systems/ohs-online-training.tsx`, `docs/qa/SEO2-*.png`, `public/systems/isg-uzaktan-egitim/*.webp` (4), `public/products/{isg-uzaktan-egitim,osgb-yonetim}.webp`, `public/og/isg-uzaktan-egitim{,-en}.png`
+- **İçerik:** `content/{cases,contact,locale,products}.ts`, `content/{tr,en}/products.ts`, `content/tr/cases/{kuru-temizleme,emlak-ofis-paneli,osgb-yonetim}.ts`, `content/en/cases/{kuru-temizleme,osgb-yonetim}.ts`, `public/llms.txt`
+- **Kod:** `src/components/HomePageV2/CasePage.tsx`, `src/utils/{case-props,jsonld}.ts`, `scripts/{sitemap.js,og.py}`; üretilen `public/sitemap.xml`
+- `RAPOR-DOVEIFY-IO.md`, `PROJECT-STATE.md`
+
+---
+
 ## PAKET SEO-1 — teknik SEO + GEO temeli (Faz 1)
 
 > Branch `feature/SEO-1-teknik-temel` (Emre açtı; `git branch --show-current` → `feature/SEO-1-teknik-temel`, exit 0; taban P8 commit'i `87115c8`).

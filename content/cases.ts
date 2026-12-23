@@ -17,6 +17,8 @@ export type CaseContent = {
     slug: CaseSlug;
     eyebrow: string;
     name: string;
+    /** SEO-2: anahtar kelimeli H1. Boşsa `name` kullanılır. */
+    h1?: string;
     definition: string;
     /** PAKET-P8: CANLI / PROTOTİP etiketi (hero, eyebrow yanında). */
     status: 'live' | 'prototype';
@@ -30,6 +32,17 @@ export type CaseContent = {
     forWhom: { title: string; body: string };
     problem: { title: string; items: string[] };
     built: { title: string; items: Array<{ title: string; description?: string }> };
+    /** SEO-2: tek ödemeli teklif. Yalnız dolu olan sistemde görünür. */
+    offer?: {
+        title: string;
+        /** Sayfada görünen fiyat metni. */
+        price: string;
+        priceValue: number;
+        /** true ise fiyat "başlayan" fiyattır; JSON-LD'ye sabit fiyat yazılmaz. */
+        priceFrom?: boolean;
+        items: Array<{ title: string; description: string }>;
+        note?: string;
+    };
     /** PAKET-P8 G2 #5: 2–4 gerçek ekran (3:2, 1200px). */
     screens: CaseImage[];
     /** PAKET-P8 G2 #6: yalnızca kaynağı olan sistemde (Şirket Tanıtım PDF). */
@@ -40,6 +53,8 @@ export type CaseContent = {
     faq: Array<{ q: string; a: string }>;
     /** PAKET-P8 G6: ilgili Bilgi Bankası yazıları (slug). */
     articles: string[];
+    /** SEO-2 §7: "İlgili okumalar" başında gösterilen sistemler (yayında olmayan atlanır). */
+    relatedSystems?: CaseSlug[];
     cta: FinalCtaContent;
 };
 
@@ -84,20 +99,22 @@ export const CASE_UI: Localized<CaseUi> = {
     }
 };
 
-/** Kart ve footer'daki kısa ad (sayfa H1'i ile aynı). */
+/** Kart, footer, breadcrumb ve JSON-LD adı (H1 `h1` alanıyla farklı olabilir, SEO-2). */
 export const CASE_NAMES: Record<CaseSlug, string> = {
     'clinic-os': 'Clinic OS',
     'brokers-brain': "Broker's Brain",
     'emlak-ofis-paneli': 'Emlak Ofis Paneli',
     'osgb-yonetim': 'OSGB Yönetim',
     'kuru-temizleme': 'Kuru Temizleme Paneli',
-    'turkisg-ai': 'TurkİSG AI'
+    'turkisg-ai': 'TurkİSG AI',
+    'isg-uzaktan-egitim': 'İSG Uzaktan Eğitim'
 };
 export const CASE_NAMES_EN: Record<CaseSlug, string> = {
     ...CASE_NAMES,
     'emlak-ofis-paneli': 'Real Estate Office Panel',
     'osgb-yonetim': 'OSGB Management',
-    'kuru-temizleme': 'Dry Cleaning Panel'
+    'kuru-temizleme': 'Dry Cleaning Panel',
+    'isg-uzaktan-egitim': 'OHS Online Training'
 };
 export const caseName = (locale: Locale, slug: CaseSlug) => (locale === 'tr' ? CASE_NAMES : CASE_NAMES_EN)[slug];
 

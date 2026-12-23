@@ -8,7 +8,7 @@ export const kuruTemizleme: CaseContent = {
     eyebrow: 'SYSTEM WE BUILT',
     name: 'Dry Cleaning Panel',
     definition: 'Order, customer, payment and report management for dry cleaners — one panel that works on the phone.',
-    status: 'prototype',
+    status: 'live',
     liveUrl: 'https://kurutemizleme-proto.netlify.app/',
     image: sysImg('kuru-temizleme', 'hero.webp', 1328, 885, 'Dry Cleaning Panel — reports screen'),
     meta: {
@@ -31,7 +31,10 @@ export const kuruTemizleme: CaseContent = {
             { title: 'Customer card', description: 'Search by name, phone or customer number; customer types, regions and balance.' },
             { title: 'Payments and debt tracking', description: 'Cash, card and bank transfer; open receivables and customers in debt.' },
             { title: 'Daily / monthly reports', description: 'Revenue, orders and items; by day, category, product, customer type and staff.' },
-            { title: 'Products and price matrix', description: 'Product definitions and prices by customer type.' }
+            { title: 'Products and price matrix', description: 'Product definitions and prices by customer type.' },
+            { title: 'Receipt and label printing', description: 'Order receipts and garment labels are printed from the software.' },
+            { title: 'Rack tracking', description: 'The rack where each order is stored is recorded.' },
+            { title: 'SMS and WhatsApp notifications', description: 'The customer is told about the order status by SMS or WhatsApp.' }
         ]
     },
     screens: [
@@ -46,11 +49,8 @@ export const kuruTemizleme: CaseContent = {
             q: 'Does a dry cleaner need software?',
             a: "If order slips are on paper and debts are kept in your head, yes. Dry cleaning software keeps orders, delivery status, payments and the month-end report in one place; who owes how much and the month's revenue are on one screen."
         },
-        {
-            q: 'Is the customer told about the order status?',
-            a: 'The panel tracks every order’s status (washing, to be delivered, in service, delivered). Customer notifications are included in the business’s own setup.'
-        },
-        { q: 'Can it handle more than one branch?', a: 'The prototype was built for a single branch. A multi-branch structure is designed in the business’s own setup.' },
+        { q: 'Is the customer told about the order status?', a: 'Yes. The customer is told about the order status by SMS or WhatsApp.' },
+        { q: 'Can it handle more than one branch?', a: 'The software was built for a single branch. A multi-branch structure is designed in the business’s own setup.' },
         { q: 'Does it work on a tablet or phone?', a: 'Yes. The panel opens in the browser; the same panel on phone, tablet and computer.' },
         { q: 'Can it follow our own receipt layout?', a: 'Yes. The system is built for each business; the product list, prices and receipt layout follow the business’s own way of working.' }
     ],

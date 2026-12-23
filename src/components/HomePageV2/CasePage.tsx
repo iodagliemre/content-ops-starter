@@ -19,7 +19,8 @@ import { breadcrumb, orgRef } from '../../utils/jsonld';
  * Clinic OS / Broker's Brain only] → Sahiplik kutusu → SSS → İlgili okumalar → Final CTA.
  * Motion: the hero fades up once (.v2-fade-up); everything else is static. No icons.
  * JSON-LD: SoftwareApplication + FAQPage.
- * SEO-1: SoftwareApplication `provider` → #org; BreadcrumbList. H1 stays the system name (Emre 02.12.2026: keyword H1 → CD).
+ * SEO-1: SoftwareApplication `provider` → #org; BreadcrumbList.
+ * SEO-2: optional keyword H1 (`content.h1`), optional price section (`content.offer`) between Ne yapar and Ekranlar, JSON-LD `offers`.
  */
 const FRAME = 'flex aspect-[3/2] w-full flex-col overflow-hidden rounded-lg border border-v2-border bg-v2-bg-base';
 
@@ -39,7 +40,18 @@ export default function CasePage({ locale, dict, content, related }: { locale: L
         image: SITE_URL + content.image.src,
         screenshot: content.screens.map((s) => SITE_URL + s.src),
         creator: { '@type': 'Organization', name: 'DOVEIFYIO AI SOLUTIONS LTD', url: SITE_URL + '/' },
-        provider: orgRef // SEO-1; no `offers` until a price is given
+        provider: orgRef, // SEO-1
+        // SEO-2: only systems with a price. A "starting from" price has no fixed `price`, only `minPrice`.
+        ...(content.offer && {
+            offers: {
+                '@type': 'Offer',
+                url,
+                seller: orgRef,
+                ...(content.offer.priceFrom
+                    ? { priceSpecification: { '@type': 'PriceSpecification', minPrice: content.offer.priceValue, priceCurrency: 'TRY' } }
+                    : { price: content.offer.priceValue, priceCurrency: 'TRY' })
+            }
+        })
     };
     const faqPage = {
         '@context': 'https://schema.org',
@@ -62,7 +74,7 @@ export default function CasePage({ locale, dict, content, related }: { locale: L
                                     {ui.status[content.status]}
                                 </span>
                             </p>
-                            <h1 className="mt-4 text-[36px] font-light leading-[1.05] text-white lg:text-[56px]">{content.name}</h1>
+                            <h1 className="mt-4 text-[36px] font-light leading-[1.05] text-white lg:text-[56px]">{content.h1 ?? content.name}</h1>
                             <p className="mt-6 max-w-[520px] text-[16px] font-normal leading-[1.6] text-v2-text-secondary lg:text-[18px]">{content.definition}</p>
                             <div className="mt-8 flex flex-col items-start gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-8">
                                 <a
@@ -127,6 +139,21 @@ export default function CasePage({ locale, dict, content, related }: { locale: L
                             ))}
                         </ul>
                     </CaseRow>
+
+                    {content.offer && (
+                        <CaseRow title={content.offer.title}>
+                            <p className="text-[32px] font-light leading-[1.1] text-white sm:text-[40px]">{content.offer.price}</p>
+                            <ul className="mt-8 grid grid-cols-1 gap-x-8 gap-y-8 sm:grid-cols-2">
+                                {content.offer.items.map((item) => (
+                                    <li key={item.title}>
+                                        <h3 className="text-[20px] font-normal leading-[1.3] text-white">{item.title}</h3>
+                                        <p className="mt-2 text-[15px] font-normal leading-[1.6] text-v2-text-secondary">{item.description}</p>
+                                    </li>
+                                ))}
+                            </ul>
+                            {content.offer.note && <p className="mt-8 text-[15px] font-normal leading-[1.6] text-v2-text-secondary">{content.offer.note}</p>}
+                        </CaseRow>
+                    )}
 
                     <CaseRow title={ui.screens}>
                         {/* G2 #5: horizontal rail, native scroll-snap (mobile swipe), no JS. Focusable so the keyboard can scroll it. */}

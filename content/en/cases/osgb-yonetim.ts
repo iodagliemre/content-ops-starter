@@ -48,8 +48,7 @@ export const osgbYonetim: CaseContent = {
     ],
     stats: [
         { value: '12+', label: 'modules' },
-        { value: 'Unlimited', label: 'companies' },
-        { value: '2,700+', label: 'OSGBs in the market' }
+        { value: 'Unlimited', label: 'companies' }
     ],
     tech: { title: 'Technology', items: ['React', 'TypeScript', 'Supabase', 'Resend'] },
     faq: [
@@ -72,6 +71,7 @@ export const osgbYonetim: CaseContent = {
         }
     ],
     articles: ['excelden-sisteme-gecis', 'saas-mi-ozel-yazilim-mi'],
+    relatedSystems: ['isg-uzaktan-egitim'],
     cta: {
         heading: "Let's build yours.",
         subline: "Let's design a system made for your business, together.",

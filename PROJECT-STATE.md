@@ -59,27 +59,29 @@
 - Mevcut site içerik omurgası korunur (bkz. `docs/content/ICERIK-ENVANTERI.md`); metin değişikliği ancak Emre talimatıyla.
 - Hero headline: "DİJİTAL ZEKÂ. GERÇEK ETKİ." (görselden, onaysız değiştirilmez)
 - Sahiplik copy: "Kod, veri ve altyapı sizin mülkünüzdür" — Emre onaylı (03.11.2026), tüm veri müşteride.
-- Doveify SaaS satmaz; Clinic OS / Broker's Brain / Emlak Ofis Paneli / OSGB Yönetim / Kuru Temizleme Paneli / TurkİSG AI kuruma özel kurulan sistem örnekleridir (P8: 6 sistem, her birinin tanıtım sayfası; canlı uygulama yalnız o sayfanın hero'sundan). Sitede 'ürün' değil 'sistem'. (Emre 03.11.2026)
+- Doveify SaaS satmaz; Clinic OS / Broker's Brain / Emlak Ofis Paneli / OSGB Yönetim / Kuru Temizleme Paneli / TurkİSG AI kuruma özel kurulan sistem örnekleridir (P8: 6 sistem, SEO-2 ile 7: İSG Uzaktan Eğitim; her birinin tanıtım sayfası; canlı uygulama yalnız o sayfanın hero'sundan). Sitede 'ürün' değil 'sistem'. (Emre 03.11.2026)
 - Gizlilik metni `docs/legal/gizlilik-2026-09-04.md` Emre'nindir; kelimesi değiştirilmez, `/gizlilik/` build'de aynen okur. (Emre 05.11.2026)
 - İletişim formu yalnız Resend ile emre@doveify.io'ya; `RESEND_API_KEY` + `RESEND_FROM` Netlify'da (Emre 05.11.2026). Netlify Forms fallback'i yok; site formu verisi saklanmaz (gizlilik §5/§7a).
 
 ## Son Paket
-- **SEO-1** (teknik SEO + GEO, Faz 1) — branch `feature/SEO-1-teknik-temel` (Emre). Rapor: RAPOR-DOVEIFY-IO.md "PAKET SEO-1". Commit'lenmedi, commit'e hazır.
-- Title ≤60 / meta ≤140 (32 sayfa); hreflang `tr-TR` / `en` / `x-default`; her sayfada tek JSON-LD `@graph` (Organization+ProfessionalService, Person, WebSite + sayfa düğümleri + BreadcrumbList; `offers` yok);
-  sitemap `lastmod` = kaynak dosyaların son commit tarihi (`git log`, salt-okunur), git yoksa `lastmod` yazılmaz (yazılar kendi `date`'i); `public/llms.txt`.
-- H1'ler değişmedi: anahtar kelimeli H1 denendi (sistem sayfalarında 10/12 kapıyı geçmedi), Emre kararıyla hepsi sistem adına döndü; 12 sayfa × 375/1280 hero ölçümü SEO-1 öncesiyle 24/24 aynı.
-- tsc/build/lint 0; JSON-LD 32/32 parse; fiyat yer tutucusu için `git grep` eşleşme yok (exit 1).
-- Önceki paket: **P8** (6 sistem sayfası, Kendi Yazılımınız, Bilgi Bankası, nav'a Bilgi Bankası) — `87115c8`'de commit'li, RAPOR-P8.md.
+- **SEO-2** (dört ürün sayfası: fiyat, anahtar kelime, yeni sayfa) — 23.12.2026, commit'lenmedi. Rapor: RAPOR-DOVEIFY-IO.md "PAKET SEO-2".
+- Fiyat (Emre): Kuru Temizleme 20.000 TL · Emlak 7.500 TL'den başlayan · OSGB Yönetim + İSG Uzaktan Eğitim birlikte 60.000 TL, 5 taksit. JSON-LD `offers` yalnız bu sistemlerde. KDV, hediye süresi, sonraki yılların bakımı, sunucu/e-posta gideri yazılmaz.
+- Kuru Temizleme rozeti CANLI. OSGB'den `2.700+ OSGB'lik pazar` kalktı. Kuru, Emlak, OSGB ve Uzaktan Eğitim'de anahtar kelimeli H1 (`h1`); Kuru ve OSGB 1280'de 2 satır, Emre onaylı.
+- **7. sistem: İSG Uzaktan Eğitim** (TR/EN), ekranlar Emre'nin tanıtım PDF'inden; yayın anahtarı `ISG_EGITIM_LIVE`. Kart ve footer sırası: `content/locale.ts` `CASE_SLUGS`.
+- tsc/build/lint 0; JSON-LD 34/34 parse; sitemap 34 URL.
+- Önceki paket: **SEO-1** — `a1519de`'de commit'li, `main`'e merge edildi (`f40358f`).
 
 ## Sonraki Adım
-1. **Emre:** SEO-1 commit `seo: SEO-1 teknik temel` → preview/deploy → `sitemap.xml`'de `<lastmod>` kontrolü (Netlify sığ klon ise sistem sayfalarında olmaz; fallback, hata değil).
-2. **CD:** H1 anahtar kelimesi (ana sayfa + 12 sistem sayfası) — mevcut H1 stili mobilde satıra 16–18 karakter alıyor, anahtar kelimeli H1 hero'yu +75–252px büyütüyor; yerleşim/stil kararı, ayrı paket.
-3. Yayından sonra: Rich Results Test (RAPOR-DOVEIFY-IO listesi), Search Console'a sitemap.
-4. SEO Faz 2 (URL/301, `/emre-dagli/`, görünür yazar satırı) — ayrı paket.
-5. Önceki açıklar: RAPOR-P8 bekleyen kararlar (OSGB canlı sitesinin "SaaS" dili, SSS taslakları, EN çeviriler), geçerli ortamda Lighthouse.
+1. **Emre:** branch `feature/SEO-2-dort-urun`, commit `seo: SEO-2 dort urun sayfasi, fiyat ve anahtar kelime` (`.claude/skills/` ve `skills-lock.json` hariç).
+2. **Emre:** taksit sayısı: tanıtım PDF'i 3 taksit, site 5 taksit diyor. EN çevirilerin onayı.
+3. `osgb.doveify.io` (ayrı repo) abonelik/beta metinleri SEO-2 ile aynı anda düzeltilmeli.
+4. **CD:** ana sayfa H1 anahtar kelimesi; DESIGN-LOCK'a Fiyat bölümü ve kart sırası.
+5. Yayından sonra: Rich Results Test, Search Console'a sitemap, `<lastmod>` kontrolü.
+6. SEO Faz 2 (URL/301, `/emre-dagli/`, görünür yazar satırı) — ayrı paket.
+7. Önceki açıklar: RAPOR-P8 bekleyen kararlar (SSS taslakları, EN çeviriler), geçerli ortamda Lighthouse.
 
 Açık kalanlar:
-- **SEO-1:** fiyat (`offers`) · kuru temizleme adı · Person `sameAs` (kişisel LinkedIn) · alt alan adları bu repoda değil.
+- **SEO-1:** Clinic OS / Broker's Brain / TurkİSG AI fiyatı (`offers`) · kuru temizleme adı · Person `sameAs` (kişisel LinkedIn) · alt alan adları bu repoda değil.
 - **RAPOR-P8:** SSS cevap taslakları ve stack/süreç maddeleri Emre onayı · EN çeviriler · arama kelimesinin tanımda geçmemesi · "kurduğumuz sistem" etiketi · Clinic OS hero kaynağının çözünürlüğü.
 - **RAPOR-P7 bekleyen kararlar:** nav <1280 hamburger (P8'de eşik 1180 → 1280) · gizlilik §2a'da site formu için sektör/çalışma alanları yok (P8 ile e-postaya "ilgilenilen sistem" de eklendi) ·
   EN gizlilik çevirisi Emre onayı · ikinci WhatsApp numarasında mesaj yok.

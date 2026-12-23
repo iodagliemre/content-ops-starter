@@ -8,7 +8,8 @@ export const osgbYonetim: CaseContent = {
     slug: 'osgb-yonetim',
     eyebrow: 'KURDUĞUMUZ SİSTEM',
     name: 'OSGB Yönetim',
-    definition: "OSGB'ler için Excel'lerin yerine tek panel: firma, doküman, atama planlama, performans, memnuniyet anketi ve finans.",
+    h1: 'OSGB Yönetim Programı', // SEO-2 (1280'de 2 satır, Emre onayı 23.12.2026)
+    definition: "OSGB'ler için Excel'lerin yerine tek program: firma, doküman, atama planlama, performans, memnuniyet anketi ve finans.", // SEO-2
     status: 'live',
     liveUrl: 'https://osgb.doveify.io',
     image: sysImg('osgb-yonetim', 'hero.webp', 1494, 996, 'OSGB Yönetim — Dashboard'),
@@ -40,6 +41,18 @@ export const osgbYonetim: CaseContent = {
             { title: 'Finans / ticari takip', description: 'Sözleşme, fatura, ödeme takibi ve teklif oluşturma.' }
         ]
     },
+    // SEO-2: metinler Emre (paket SEO-2)
+    offer: {
+        title: 'Fiyat',
+        price: '60.000 TL',
+        priceValue: 60000,
+        items: [
+            { title: 'İki program birlikte', description: 'OSGB Yönetim ve İSG Uzaktan Eğitim aynı fiyatla kurulur.' },
+            { title: '5 taksit, fiyat farkı yok', description: "Tek seferde ya da 12.000 TL'lik 5 eşit taksitle ödenir." },
+            { title: 'Markanıza özel kurulum', description: "OSGB'nizin adı, logosu ve adresiyle ayrı kurulur." },
+            { title: 'Kod ve veri sizin', description: "Kod, veri ve altyapı OSGB'nizin olur." }
+        ]
+    },
     screens: [
         sysImg('osgb-yonetim', 'screen-1.webp', 1200, 800, 'İSG Katip atama planlama'),
         sysImg('osgb-yonetim', 'screen-2.webp', 1200, 800, 'Doküman takip: tarih bazlı renklendirme'),
@@ -47,11 +60,12 @@ export const osgbYonetim: CaseContent = {
     ],
     stats: [
         { value: '12+', label: 'modül' },
-        { value: 'Sınırsız', label: 'firma' },
-        { value: '2.700+', label: "OSGB'lik pazar" }
+        { value: 'Sınırsız', label: 'firma' }
     ],
     tech: { title: 'Teknoloji', items: ['React', 'TypeScript', 'Supabase', 'Resend'] },
     faq: [
+        { q: 'OSGB programı ne kadar?', a: "OSGB Yönetim ve İSG Uzaktan Eğitim birlikte 60.000 TL. Tek seferlik kurulum bedelidir ve fiyat farkı olmadan 5 taksitle ödenebilir." },
+        { q: 'Aylık abonelik veya kullanıcı başı ücret var mı?', a: "Hayır. Program bir kez satın alınır ve OSGB'nize ayrı kurulur; abonelik ya da kullanıcı başı lisans ücreti yoktur." },
         {
             q: 'OSGB yazılımı hangi işleri kapsar?',
             a: "Firma yönetimi, doküman takibi, İSG Katip uyumlu atama planlama, profesyonel takvimi, performans yönetimi, müşteri memnuniyet anketi ve fatura, sözleşme, teklif takibi. OSGB Yönetim bunları Excel'lerin yerine tek panelde toplar."
@@ -74,6 +88,7 @@ export const osgbYonetim: CaseContent = {
         }
     ],
     articles: ['excelden-sisteme-gecis', 'saas-mi-ozel-yazilim-mi'],
+    relatedSystems: ['isg-uzaktan-egitim'],
     cta: {
         heading: 'Benzerini sizin için kuralım.',
         subline: 'İşletmenize özel sistemi birlikte tasarlayalım.',
