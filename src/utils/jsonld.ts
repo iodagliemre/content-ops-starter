@@ -1,7 +1,7 @@
 /**
  * PAKET SEO-1 (Emre 02.12.2026). Site-wide JSON-LD nodes, rendered by SiteHead.tsx as ONE `@graph` together with the
  * page's own nodes (SoftwareApplication, Article, Service, FAQPage, BreadcrumbList). Nodes reference each other by @id.
- * No price anywhere: SoftwareApplication gets no `offers` until a price is given (RAPOR-DOVEIFY-IO "bekleyen karar").
+ * SEO-2: SoftwareApplication gets `offers` only on systems with `content.offer` (CasePage.tsx); no price elsewhere.
  */
 import { SITE_URL, DEFAULT_LOCALE, LOCALE_PATH, type Locale } from '../../content/locale';
 import { organization } from '../../content/meta';

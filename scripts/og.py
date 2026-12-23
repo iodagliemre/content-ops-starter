@@ -128,6 +128,7 @@ SYSTEMS = [
     ("osgb-yonetim", "OSGB Yönetim", "OSGB Management"),
     ("kuru-temizleme", "Kuru Temizleme Paneli", "Dry Cleaning Panel"),
     ("turkisg-ai", "TurkİSG AI", "TurkİSG AI"),
+    ("isg-uzaktan-egitim", "İSG Uzaktan Eğitim", "OHS Online Training"),
 ]
 
 
@@ -141,6 +142,9 @@ def main(only):
     if only != "bilgi":
         for slug, tr, en in SYSTEMS:
             shot = f"systems/{slug}/hero.webp"
+            if not os.path.exists(os.path.join(PUB, shot)):
+                print(f"skip {slug}: {shot} missing")  # SEO-2: screenshots pending
+                continue
             system_og(f"og/{slug}.png", "KURDUĞUMUZ SİSTEM", tr, shot)
             system_og(f"og/{slug}-en.png", "SYSTEM WE BUILT", en, shot)
         article_og("og/kendi-yaziliminiz.png", "KENDİ YAZILIMINIZ", "Kendi yazılımınızı yaptırın.")

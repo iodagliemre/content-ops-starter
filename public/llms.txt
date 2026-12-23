@@ -6,11 +6,12 @@
 
 ## Kurduğumuz sistemler
 
+- [İSG Uzaktan Eğitim](https://doveify.io/sistemler/isg-uzaktan-egitim/): OSGB'ler için İSG uzaktan eğitim programı; hazır eğitimler, süre takibi, sınav ve belge. OSGB'nin kendi adıyla kurulur.
 - [Clinic OS](https://doveify.io/sistemler/clinic-os/): Klinik yönetim yazılımı; randevu, hasta kaydı, faturalama ve WhatsApp iletişimi tek ekranda.
 - [Broker's Brain](https://doveify.io/sistemler/brokers-brain/): Emlak ofisleri için WhatsApp talep yönetimi ve yapay zekâ CRM'i.
 - [Emlak Ofis Paneli](https://doveify.io/sistemler/emlak-ofis-paneli/): 1–10 danışmanlı emlak ofisleri için portföy, müşteri ve randevu takibi.
 - [OSGB Yönetim](https://doveify.io/sistemler/osgb-yonetim/): OSGB yazılımı; firma, doküman, İSG Katip atama planlama, performans, anket ve finans tek panelde.
-- [Kuru Temizleme Paneli](https://doveify.io/sistemler/kuru-temizleme/): Kuru temizleme programı; sipariş, müşteri, tahsilat ve rapor yönetimi (prototip).
+- [Kuru Temizleme Paneli](https://doveify.io/sistemler/kuru-temizleme/): Kuru temizleme programı; sipariş, müşteri, tahsilat ve rapor yönetimi.
 - [TurkİSG AI](https://doveify.io/sistemler/turkisg-ai/): Türk mevzuatıyla eğitilmiş iş güvenliği yapay zekâ asistanı.
 
 ## Hizmet
@@ -27,6 +28,6 @@
 
 ## English
 
-- [Systems we built](https://doveify.io/en/): Clinic OS, Broker's Brain, Real Estate Office Panel, OSGB Management, Dry Cleaning Panel, TurkİSG AI.
+- [Systems we built](https://doveify.io/en/): OHS Online Training, Clinic OS, Broker's Brain, Real Estate Office Panel, OSGB Management, Dry Cleaning Panel, TurkİSG AI.
 - [Your own software](https://doveify.io/en/your-own-software/): Custom software the business owns.
 - [Knowledge Base](https://doveify.io/en/knowledge-base/): The five articles above in English.

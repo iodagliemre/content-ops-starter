@@ -26,22 +26,31 @@ export const CONTACT_PATH: Localized<string> = { tr: '/iletisim/', en: '/en/cont
 export const PRIVACY_PATH: Localized<string> = { tr: '/gizlilik/', en: '/en/privacy/' };
 
 /**
- * PAKET-P8 G1: six systems, in Emre's order (homepage carousel, footer, sitemap). Each has an intro page;
+ * PAKET-P8 G1 → SEO-2 K8: systems in Emre's order (homepage carousel, footer). Each has an intro page;
  * the live app is linked from that page's hero, never from the card.
  */
-export type CaseSlug = 'clinic-os' | 'brokers-brain' | 'emlak-ofis-paneli' | 'osgb-yonetim' | 'kuru-temizleme' | 'turkisg-ai';
-export const CASE_SLUGS: CaseSlug[] = ['clinic-os', 'brokers-brain', 'emlak-ofis-paneli', 'osgb-yonetim', 'kuru-temizleme', 'turkisg-ai'];
+export type CaseSlug = 'clinic-os' | 'brokers-brain' | 'emlak-ofis-paneli' | 'osgb-yonetim' | 'kuru-temizleme' | 'turkisg-ai' | 'isg-uzaktan-egitim';
+/**
+ * SEO-2 §5: publish switch for the İSG Uzaktan Eğitim page. If false, its routes return 404 and it is left out of the
+ * carousel, footer, related links and sitemap (scripts/sitemap.js reads this line). On since 23.12.2026 (screenshots in).
+ */
+export const ISG_EGITIM_LIVE: boolean = true;
+const ALL_CASE_SLUGS: CaseSlug[] = ['isg-uzaktan-egitim', 'osgb-yonetim', 'emlak-ofis-paneli', 'kuru-temizleme', 'clinic-os', 'brokers-brain', 'turkisg-ai'];
+export const isCaseLive = (slug: CaseSlug) => slug !== 'isg-uzaktan-egitim' || ISG_EGITIM_LIVE;
+/** Published systems only. */
+export const CASE_SLUGS: CaseSlug[] = ALL_CASE_SLUGS.filter(isCaseLive);
 const EN_CASE_SLUG: Record<CaseSlug, string> = {
     'clinic-os': 'clinic-os',
     'brokers-brain': 'brokers-brain',
     'emlak-ofis-paneli': 'real-estate-office-panel',
     'osgb-yonetim': 'osgb-management',
     'kuru-temizleme': 'dry-cleaning-panel',
-    'turkisg-ai': 'turkisg-ai'
+    'turkisg-ai': 'turkisg-ai',
+    'isg-uzaktan-egitim': 'ohs-online-training'
 };
 export const CASE_PATH: Localized<Record<CaseSlug, string>> = {
-    tr: Object.fromEntries(CASE_SLUGS.map((s) => [s, `/sistemler/${s}/`])) as Record<CaseSlug, string>,
-    en: Object.fromEntries(CASE_SLUGS.map((s) => [s, `/en/systems/${EN_CASE_SLUG[s]}/`])) as Record<CaseSlug, string>
+    tr: Object.fromEntries(ALL_CASE_SLUGS.map((s) => [s, `/sistemler/${s}/`])) as Record<CaseSlug, string>,
+    en: Object.fromEntries(ALL_CASE_SLUGS.map((s) => [s, `/en/systems/${EN_CASE_SLUG[s]}/`])) as Record<CaseSlug, string>
 };
 
 /** PAKET-P8 G4: "yazılım yaptırma" solution page (not in the nav; footer + homepage text link). */

@@ -8,7 +8,8 @@ export const emlakOfisPaneli: CaseContent = {
     slug: 'emlak-ofis-paneli',
     eyebrow: 'KURDUĞUMUZ SİSTEM',
     name: 'Emlak Ofis Paneli',
-    definition: '1–10 danışmanlı emlak ofisleri için portföy, müşteri ve randevu takibi — telefonda ve bilgisayarda aynı panel.',
+    h1: 'Emlak Ofisi Programı', // SEO-2
+    definition: '1–10 danışmanlı ofisler için emlak programı: portföy, müşteri ve randevu takibi. Telefonda ve bilgisayarda aynı panel.', // SEO-2
     status: 'live',
     liveUrl: 'https://emlak.doveify.io/giris',
     image: sysImg('emlak-ofis-paneli', 'hero.webp', 1358, 905, 'Emlak Ofis Paneli — Bugün ekranı'),
@@ -40,6 +41,18 @@ export const emlakOfisPaneli: CaseContent = {
             { title: 'Ofis kayıtları ayrı', description: 'Diğer ofisler göremez.' }
         ]
     },
+    // SEO-2: metinler Emre (paket SEO-2)
+    offer: {
+        title: 'Fiyat',
+        price: "7.500 TL'den başlayan fiyatlarla",
+        priceValue: 7500,
+        priceFrom: true,
+        items: [
+            { title: 'Tek ödeme', description: 'Program kiralanmaz. Bir kez ödersiniz, sistem ofisinizin olur.' },
+            { title: 'İlk yıl bakım ücretsiz', description: 'Kurulumdan sonraki 12 ay bakım için ücret ödemezsiniz.' },
+            { title: 'Kod ve veri sizin', description: 'Kod, veri ve altyapı ofisinize teslim edilir.' }
+        ]
+    },
     screens: [
         sysImg('emlak-ofis-paneli', 'screen-1.webp', 1200, 800, 'Bugün ekranı: günün randevuları, hatırlatmalar, aylık satış ve kiralama'),
         sysImg('emlak-ofis-paneli', 'screen-2.webp', 1200, 800, 'Haftalık takvim'),
@@ -47,6 +60,9 @@ export const emlakOfisPaneli: CaseContent = {
     ],
     tech: { title: 'Teknoloji', items: ['React', 'TypeScript', 'Supabase', 'Excel içe aktarma', 'PWA'] },
     faq: [
+        { q: 'Emlak programı ne kadar?', a: "Emlak Ofis Paneli 7.500 TL'den başlayan fiyatlarla kurulur. Tek seferlik ödemedir ve ilk yıl bakım ücretsizdir." },
+        { q: 'Emlak programı kiralık mı, satın mı alınıyor?', a: 'Satın alınır. Program ofisinize kendi logonuz ve kendi adresinizle kurulur; kod, veri ve altyapı sizin olur. Aylık abonelik ve danışman başına lisans yoktur.' },
+        { q: 'Emlak CRM ile emlak ofisi programı aynı şey mi?', a: 'Emlak CRM müşteri ve talep takibine odaklanır. Emlak Ofis Paneli bunu portföy, mülk sahibi, randevu ve satış/kiralama kaydıyla aynı yerde tutar.' },
         {
             q: 'Emlak ofisi yazılımı ne işe yarar?',
             a: 'Portföyü, müşterileri ve randevuları tek yerde toplar. Emlak Ofis Paneli\'nde mülk sahibi, ilgilenen kişiler, tarihli görüşme notları ve yer gösterme randevuları aynı kayıtta durur; Bugün ekranı günün işini ve ayın satış/kiralama sayılarını gösterir.'

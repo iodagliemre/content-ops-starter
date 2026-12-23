@@ -35,7 +35,11 @@ const homeSources = (l) => [
     ...['index', 'Hero', 'HeroHead', 'Products', 'ProductStageDesktop', 'ProductRailMobile', 'WebFactory', 'Transformation', 'Ownership', 'Why', 'Work', 'FinalCta'].map((f) => `${C}${f}.tsx`)
 ];
 
+// SEO-2: İSG Uzaktan Eğitim is listed only when ISG_EGITIM_LIVE is true in content/locale.ts.
+const isgEgitimLive = /ISG_EGITIM_LIVE: boolean = true/.test(fs.readFileSync(path.join(ROOT, 'content', 'locale.ts'), 'utf8'));
+
 const systems = [
+    ...(isgEgitimLive ? [['isg-uzaktan-egitim', 'ohs-online-training']] : []),
     ['clinic-os', 'clinic-os'],
     ['brokers-brain', 'brokers-brain'],
     ['emlak-ofis-paneli', 'real-estate-office-panel'],

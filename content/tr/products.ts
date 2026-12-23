@@ -1,6 +1,6 @@
 // PAKET-P6 A1: TR sözlüğü (products). Tip ve dilden bağımsız sabitler: content/products.ts.
 import type { ProductsContent } from '../products';
-import { item } from '../products';
+import { inSiteOrder, item } from '../products';
 
 export const products: ProductsContent = {
     section: {
@@ -9,8 +9,9 @@ export const products: ProductsContent = {
         description: 'Sektöre özel kurduğumuz sistemler: her biri bir işletme için sıfırdan tasarlandı, sahipliği onda.',
         cardCta: 'SİSTEMİ İNCELE'
     },
-    items: [
-        // PAKET-P8 G1: Emre'nin sırası. Mevcut 4 kart metni aynı (OSGB WEB → OSGB YÖNETİM: sistemin adı); iki yeni kartın
+    items: inSiteOrder([
+        item('tr', 'isg-uzaktan-egitim', 'İSG UZAKTAN EĞİTİM', "OSGB'ler için kendi markasıyla kurulan uzaktan eğitim programı."),
+        // Sıra: content/locale.ts CASE_SLUGS (SEO-2 K8). PAKET-P8 G1: mevcut 4 kart metni aynı (OSGB WEB → OSGB YÖNETİM: sistemin adı); iki yeni kartın
         // tek satırlık açıklaması tanıtım sayfası tanımından kısaltıldı (RAPOR-P8).
         item('tr', 'clinic-os', 'CLINIC OS', 'Sağlık kurumları için bütünleşik yönetim sistemi.'),
         item('tr', 'brokers-brain', "BROKER'S BRAIN", 'Gayrimenkul profesyonelleri için akıllı takip ve analiz platformu.'),
@@ -19,7 +20,7 @@ export const products: ProductsContent = {
         item('tr', 'kuru-temizleme', 'KURU TEMİZLEME', 'Kuru temizleme için sipariş, müşteri ve tahsilat yönetimi.'),
         // TR metin Emre onaylı (05.09.2026).
         item('tr', 'turkisg-ai', 'TURKISG AI', 'İSG profesyonelleri için yapay zekâ asistanı.')
-    ],
+    ]),
     prevLabel: 'Önceki sistem',
     nextLabel: 'Sonraki sistem'
 };

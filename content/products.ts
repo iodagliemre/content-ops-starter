@@ -11,7 +11,7 @@
  * P5 ek (Emre, 03.11.2026): Doveify SaaS satmaz; bunlar kuruma özel kurulan sistem örnekleri — sitede
  * "ürün" değil "sistem" (eyebrow, açıklama, kart CTA, ok etiketleri). Kimlikler (`#urunler`, `Product` tipi) aynı.
  */
-import { CASE_PATH, type CaseSlug, type Locale } from './locale';
+import { CASE_PATH, CASE_SLUGS, type CaseSlug, type Locale } from './locale';
 
 export type Product = {
     id: string;
@@ -29,16 +29,17 @@ export type ProductsContent = {
     nextLabel: string;
 };
 
-// PAKET-P8 G1: six cards, every card CTA goes to the system's own intro page (no external link on a card;
-// the live app is linked from the intro page). Order (Emre): Clinic OS → Broker's Brain → Emlak Ofis Paneli →
-// OSGB Yönetim → Kuru Temizleme → TurkİSG AI. First state: Clinic OS in the centre (index 0, left arrow disabled).
+// PAKET-P8 G1: every card CTA goes to the system's own intro page (no external link on a card;
+// the live app is linked from the intro page). Order (Emre, SEO-2 K8): CASE_SLUGS in
+// content/locale.ts. First state: the first card in the centre (index 0, left arrow disabled).
 const IMAGES: Record<CaseSlug, string> = {
     'clinic-os': '/products/clinic-os.webp',
     'brokers-brain': '/products/brokers-brain.webp',
     'emlak-ofis-paneli': '/products/emlak-ofis-paneli.webp',
-    'osgb-yonetim': '/products/osgb-web.webp',
+    'osgb-yonetim': '/products/osgb-yonetim.webp',
     'kuru-temizleme': '/products/kuru-temizleme.webp',
-    'turkisg-ai': '/products/turkisg-ai.webp'
+    'turkisg-ai': '/products/turkisg-ai.webp',
+    'isg-uzaktan-egitim': '/products/isg-uzaktan-egitim.webp'
 };
 
 export const item = (locale: Locale, id: CaseSlug, title: string, description: string): Product => ({
@@ -49,4 +50,6 @@ export const item = (locale: Locale, id: CaseSlug, title: string, description: s
     external: false,
     image: IMAGES[id]
 });
-export const INITIAL_ACTIVE_INDEX = 0; // Clinic OS (P8 G1)
+/** SEO-2 K8: cards in CASE_SLUGS order; unpublished systems are dropped. */
+export const inSiteOrder = (items: Product[]): Product[] => CASE_SLUGS.map((slug) => items.find((p) => p.id === slug)).filter((p): p is Product => Boolean(p));
+export const INITIAL_ACTIVE_INDEX = 0; // first card in site order (SEO-2 K8)
